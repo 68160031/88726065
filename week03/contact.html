@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา</title>
+</head>
+
+<body>
+    <header>
+        <h1>ติดต่อเรา</h1>
+        <nav>
+            <a href="index.html">หน้าแรก</a> |
+            <a href="contact.html">ติดต่อเรา</a>
+        </nav>
+    </header>
+
+    <main>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อ</legend>
+
+                <label for="name">ชื่อ</label>
+                <input type="text" id="name" name="name" required />
+
+                <!-- ข้อ 4: สลับช่อง "หัวข้อ" ขึ้นมาไว้ก่อน "อีเมล" -->
+                <label for="topic">หัวข้อ</label>
+                <select id="topic" name="topic">
+                    <option value="question">สอบถามทั่วไป</option>
+                    <option value="complaint">แจ้งปัญหา</option>
+                </select>
+
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" name="email" required />
+
+                <label for="phone">เบอร์โทรศัพท์</label>
+                <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}" maxlength="10"
+                    required />
+
+                <label for="message">ข้อความ</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <!-- ข้อ 1: เพิ่ม checkbox รับข่าวสารทางอีเมล -->
+                <div>
+                    <input type="checkbox" id="subscribe" name="subscribe" value="yes" />
+                    <label for="subscribe">รับข่าวสารทางอีเมล</label>
+                </div>
+            </fieldset>
+
+            <button type="submit">ส่งข้อความ</button>
+            <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">&times;</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2569 ปลงภพ จันทร์อ่ำ</p>
+    </footer>
+</body>
+
+</html>
